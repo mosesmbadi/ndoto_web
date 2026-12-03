@@ -1,15 +1,14 @@
 const STEPS = [
   { title: "Sign in with Google or Facebook", body: "No passwords to remember. Tell us who you are, what you're looking for and where, and add a few photos." },
   { title: "Discover people near you, or back home", body: "Browse a deck matched to your city, or to the cities you're looking in. Living in London but want someone from Nairobi? That's the point." },
-  { title: "Unlock the profiles you care about", body: "Previews are free. Spend tokens to see someone's full profile and start a conversation. Each person sets their own unlock price, so attention means something." },
+  { title: "Unlock the profiles you care about", body: "Previews are free. Pay a few shillings to see someone's full profile and start a conversation. Each person sets their own unlock price, so attention means something." },
   { title: "Chat with intent", body: "Replies are always free. A short message limit before someone replies keeps inboxes calm and conversations real." },
 ];
 
 const FEATURES = [
   { title: "Diaspora bridge", body: "Look in the cities that matter to you, not just the one you live in." },
-  { title: "Pay locally", body: "Top up with M-Pesa in Kenya, or with Paystack and cards everywhere else." },
+  { title: "Pay with M-Pesa", body: "Top up your wallet in Ksh with M-Pesa, from Ksh 5." },
   { title: "You set your worth", body: "Choose what it costs to unlock your profile and control what a preview shows." },
-  { title: "Premium, if you want it", body: "See everyone in full, chat without tokens and see who liked you." },
 ];
 
 export default function Home() {
@@ -61,7 +60,7 @@ export default function Home() {
       <section id="safety" className="wrap section">
         <h2>Safety first</h2>
         <p className="lead narrow">
-          Ndoto is for adults 18 and over. Selfie verification, block and report on every profile and chat,
+          Ndoto is for adults 18 and over. Block and report on every profile and chat,
           warnings when someone asks to move off the app or for money, and no message text on your lock
           screen by default. Read our <a href="/community-guidelines/">Community Guidelines</a>.
         </p>

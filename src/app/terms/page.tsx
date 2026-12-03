@@ -27,13 +27,12 @@ export default function Terms() {
         <a href="/delete-account/">Delete your account</a>.
       </p>
 
-      <h2>3. Tokens, unlocks and Premium</h2>
+      <h2>3. Your wallet and unlocks</h2>
       <ul>
-        <li>Tokens are a limited, non-transferable licence to use paid features in the app. They have no cash value and are not refundable except where the law requires or these terms say so.</li>
-        <li>Unlocking a profile spends the number of tokens its owner has set. Promotional tokens are spent before purchased tokens. Promotional tokens may expire.</li>
-        <li>Top-ups are processed by our payment partners (M-Pesa, Paystack and card networks). Prices are shown before you pay.</li>
-        <li>Premium and Verified Plus are subscriptions billed in advance for each period until you cancel. Cancelling stops the next renewal; the current period runs to its end.</li>
-        <li>If a payment is reversed or found to be fraudulent we may remove the tokens or features it paid for.</li>
+        <li>You can top up your Ndoto wallet in Kenyan shillings (Ksh) with M-Pesa. The minimum top-up is Ksh 5. Prices are shown in Ksh before you pay.</li>
+        <li>Your wallet balance can only be spent on unlocks in Ndoto. It can&apos;t be withdrawn, transferred or exchanged for cash, and it isn&apos;t refunded except where the law requires or these terms say so.</li>
+        <li>Unlocking a profile costs the price its owner has set. New members get a small free credit, which is spent before money you topped up and may expire.</li>
+        <li>If a payment is reversed or found to be fraudulent we may remove the balance or unlocks it paid for.</li>
       </ul>
 
       <h2>4. How you must behave</h2>

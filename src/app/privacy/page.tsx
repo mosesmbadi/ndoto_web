@@ -21,7 +21,6 @@ export default function Privacy() {
         <li><strong>Phone number (optional):</strong> if you add one, or from your first successful M-Pesa top-up.</li>
         <li><strong>Activity:</strong> likes, passes, matches, unlocks, messages, blocks, reports, and settings.</li>
         <li><strong>Payments:</strong> amounts, currency, status and the reference from our payment provider. We do not receive or store your full card details or M-Pesa PIN.</li>
-        <li><strong>Verification:</strong> if you verify with a selfie, the selfie and the result of the check.</li>
         <li><strong>Device data:</strong> app version, device type, push notification token, IP address and logs needed to keep the service secure.</li>
       </ul>
 
@@ -29,7 +28,7 @@ export default function Privacy() {
       <ul>
         <li>To create your account and show your profile to people you may match with, according to your visibility settings.</li>
         <li>To recommend profiles, deliver messages and send notifications you have switched on.</li>
-        <li>To process top-ups and subscriptions and keep an accurate token ledger.</li>
+        <li>To process M-Pesa top-ups and keep an accurate record of your wallet.</li>
         <li>To keep members safe: detect scams, spam and fake accounts, review reports and enforce our rules.</li>
         <li>To meet legal obligations and respond to lawful requests.</li>
         <li>To understand and improve Ndoto using aggregated data.</li>
@@ -41,8 +40,8 @@ export default function Privacy() {
 
       <h2>Who we share it with</h2>
       <ul>
-        <li><strong>Other members:</strong> what your profile and settings allow. A preview shows less than a full profile; the full profile is shown to people who unlock it, to Premium members, and to people you have unlocked.</li>
-        <li><strong>Service providers</strong> acting on our instructions: Google and Meta (sign-in), Safaricom M-Pesa and Paystack (payments), OneSignal (push notifications), and our hosting and storage providers.</li>
+        <li><strong>Other members:</strong> what your profile and settings allow. A preview shows less than a full profile; the full profile is shown to people who unlock it and to people you have unlocked.</li>
+        <li><strong>Service providers</strong> acting on our instructions: Google and Meta (sign-in), Safaricom M-Pesa (payments), OneSignal (push notifications), and our hosting and storage providers.</li>
         <li><strong>Authorities</strong> when the law requires it, or to protect someone from serious harm.</li>
         <li><strong>A buyer or successor</strong> if Ndoto is sold or merged, under this policy.</li>
       </ul>
@@ -58,8 +57,8 @@ export default function Privacy() {
       <p>
         We keep your data while your account is open. When you delete your account it is hidden immediately and
         permanently deleted within 30 days, except records we must keep longer: payment records for tax and
-        accounting, and information about accounts removed for serious safety violations, kept to stop them coming
-        back.
+        accounting, safety reports made by or about the account so abuse can still be handled, and information about
+        accounts removed for serious safety violations, kept to stop them coming back.
       </p>
 
       <h2>Your rights</h2>
